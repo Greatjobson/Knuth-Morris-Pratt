@@ -73,6 +73,7 @@ public class KMP {
 
         }
     }
+
     /**
      * preprocesses the pattern, building the LPS (Longest Prefix Suffix) array
      * and return it
